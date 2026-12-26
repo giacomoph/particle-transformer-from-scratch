@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+/data/
+*.root
+*.parquet
+*.csv
+
+# PyTorch weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# Training logs
+runs/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
